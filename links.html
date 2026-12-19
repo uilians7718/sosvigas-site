@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://sosvigas.com.br/links.html">
+<title>SOS Vigas | Links</title>
+<meta name="description" content="Peça seu orçamento de vigas metálicas e materiais para solda em Salvador. Fale com a SOS Vigas no WhatsApp.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+body{background:var(--navy)}
+.lt{max-width:480px;margin:0 auto;padding:40px 18px 56px;color:#fff;text-align:center}
+.lt .av{width:96px;border-radius:50%;margin:0 auto 18px}
+.lt h1{font-size:30px}
+.lt .sub{color:#C9D3E1;margin-top:8px;font-size:16px}
+.lt .box{margin-top:28px;text-align:left;color:var(--ink)}
+.lt .box h2{font-size:24px}
+.lt .box .lead{font-size:15px;margin:6px 0 18px}
+.lt form.orc .row{grid-template-columns:1fr}
+.links{display:grid;gap:12px;margin-top:22px}
+.links a{display:flex;align-items:center;justify-content:center;min-height:54px;border:2px solid rgba(255,255,255,.35);border-radius:4px;color:#fff;text-decoration:none;font-weight:700}
+.links a:hover{border-color:var(--yel);color:var(--yel)}
+.links a.y{background:var(--yel);border-color:var(--yel);color:var(--ink)}
+.lt .addr{margin-top:22px;font-size:14px}
+.lt .addr a{color:#C9D3E1}
+.lt footer{background:none;margin-top:16px;font-size:13px;color:#8FA6C4}
+</style>
+</head>
+<body>
+<main class="lt">
+  <img class="av" src="img/simbolo-amarelo.svg" alt="">
+  <h1>SOS Vigas</h1>
+  <p class="sub">Vigas metálicas usadas e materiais para solda · Salvador-BA. Venda fracionada, corte na medida.</p>
+
+  <div class="box">
+    <h2>Receba nosso portfólio</h2>
+    <p class="lead">Preencha e o WhatsApp abre com a mensagem pronta.</p>
+    <form class="orc" novalidate>
+      <label>Nome<input id="l-nome" name="nome" autocomplete="name" required></label>
+      <label>E-mail<input id="l-email" name="email" type="email" autocomplete="email" required></label>
+      <label>Telefone (WhatsApp)<input id="l-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(71) 9____-____" required></label>
+      <label>Por onde nos conheceu?
+        <select id="l-canal" name="canal" required>
+          <option value="">Escolha</option>
+          <option>Instagram</option><option>Facebook</option><option>Busca no Google</option>
+          <option>Anúncio do Google</option><option>Google Meu Negócio</option><option>Indicação</option><option>Outro</option>
+        </select>
+      </label>
+      <p class="err" role="alert"></p>
+      <button class="btn y" type="submit">Enviar e abrir o WhatsApp</button>
+    </form>
+    <div class="done" hidden>
+      <h3>Pronto! Agora é no WhatsApp.</h3>
+      <p>Se o WhatsApp não abriu sozinho, toque no botão abaixo.</p>
+      <a class="btn y" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+    </div>
+  </div>
+
+  <nav class="links" aria-label="Links">
+    <a data-wa href="#">Falar direto no WhatsApp</a>
+    <a data-wa="Olá, tudo bem? Tenho vigas para vender e gostaria de uma avaliação." href="#">Quero vender vigas</a>
+    <a href="index.html">Visitar o site</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Coronel%20Jos%C3%A9%20Rodolfo%20Pereira%20de%20Souza%2C%20133C%2C%20Salvador%20-%20BA" target="_blank" rel="noopener">Como chegar</a>
+    <a href="https://www.instagram.com/sosvigas/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+  <p class="addr"><a href="https://www.google.com/maps/search/?api=1&query=Rua%20Coronel%20Jos%C3%A9%20Rodolfo%20Pereira%20de%20Souza%2C%20133C%2C%20Salvador%20-%20BA" target="_blank" rel="noopener">Rua Coronel José Rodolfo Pereira de Souza, 133C · Salvador-BA</a></p>
+  <footer>© 2026 SOS Vigas</footer>
+</main>
+<script src="form.js"></script>
+</body>
+</html>
